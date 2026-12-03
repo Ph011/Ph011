@@ -2,7 +2,10 @@
   <img src="./pedrosys.jpg" width="100%" alt="Pedro.sys - Ciência de Dados e Tecnologia">
 </p>
 
-# Opa, tudo bem? Eu sou o **Ph011**, muito prazer 🙋🏻‍♂️
+<h1 align="center">Pedro Silva</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/Ci%C3%AAncia%20de%20Dados%20para%20Neg%C3%B3cios-Fatec-Green?style=for-the-badge&labelColor=Black&color=Green" alt="Estudante de Ciência de Dados">
+</p>
 * 🙅🏻‍♂️ Meu nome é __*Pedro Henrique Santana da Silva*__.
 * 🔞 tenho __*23 anos*__.
 * 👨🏻‍🎓 Atualmente estou cursando __*Tecnólogo em Ciências de Dados para Negócios*__ na **Fatec - Sebrae**.
