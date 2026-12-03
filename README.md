@@ -1,6 +1,7 @@
 <p align="center">
   <img src="./pedrosys.jpg" width="100%" alt="Pedro.sys - Ciência de Dados e Tecnologia">
 </p>
+
 # Opa, tudo bem? Eu sou o **Ph011**, muito prazer 🙋🏻‍♂️
 * 🙅🏻‍♂️ Meu nome é __*Pedro Henrique Santana da Silva*__.
 * 🔞 tenho __*23 anos*__.
