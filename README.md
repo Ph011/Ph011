@@ -3,7 +3,10 @@
 </p>
 
 <h1 align="center">Pedro Silva</h1>
-<p align="center">
+<p align="left">
+  <img src="https://img.shields.io/badge/Ci%C3%AAncia%20de%20Dados%20para%20Neg%C3%B3cios-Fatec-Green?style=for-the-badge&labelColor=Black&color=Green" alt="Estudante de Ciência de Dados">
+</p>
+<p align="right">
   <img src="https://img.shields.io/badge/Ci%C3%AAncia%20de%20Dados%20para%20Neg%C3%B3cios-Fatec-Green?style=for-the-badge&labelColor=Black&color=Green" alt="Estudante de Ciência de Dados">
 </p>
 * 🙅🏻‍♂️ Meu nome é __*Pedro Henrique Santana da Silva*__.
