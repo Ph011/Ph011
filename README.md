@@ -15,8 +15,17 @@
 <h2>
   Skills 🖥️⌨️🖱️
 </h2>
-<p align="left">   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" width="40" height="40"/> <img src="https://images.vexels.com/media/users/3/206265/isolated/preview/937bfaabeb6e4b51bdc159f4694831f3-icones-dos-eua-e-reino-unido.png" width="40" height="40"/>
-<!---
-Ph011/Ph011 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p>
+  <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/523f8700-9b3c-4e16-a843-4a3993a9ab95" />
+  <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/d607621b-6ef2-478f-940c-d6141830d19a" />
+  <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/2ec1f95e-ccf1-456a-8ec0-e8b3cf9979d5" />
+  <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/acf62ca1-db27-4bd1-b16a-93f6fc75ff80" />
+  <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/35f65f95-9a33-478c-8f72-2dee22ece810" />
+  <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/6284256f-9f3a-4f73-848c-19fc91d71041" />
+  <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/a143d78a-ec15-4f7b-b6fb-f18fadd1bb46" />
+  <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/458ce23c-6666-4413-ba46-cb46fc4943f2" />
+  <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/5fc4b470-e8f2-4a2c-b7b7-e64fb620d1b7" />
+  <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/13918ce4-e3a4-46dc-8ea7-3507786fb50f" />
+  <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/121362c5-33af-47c4-8d17-53c752ff960f" />
+</p>
+
