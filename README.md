@@ -3,18 +3,16 @@
 </p>
 
 <h1 align="center">Pedro Silva</h1>
-<p align="left">
-  <img src="https://img.shields.io/badge/Ci%C3%AAncia%20de%20Dados%20para%20Neg%C3%B3cios-Fatec-Green?style=for-the-badge&labelColor=Black&color=Green" alt="Estudante de Ciência de Dados">
+<p align="center">
+  <img alt="Static Badge" src="https://img.shields.io/badge/Ci%C3%AAncia%20de%20Dados%20para%20Neg%C3%B3cios-Fatec-%2300A82D?style=for-the-badge">
+  <img alt="Static Badge" src="https://img.shields.io/badge/2%C2%BA-Semestre-%2300A82D?style=for-the-badge">
 </p>
-<p align="right">
-  <img src="https://img.shields.io/badge/Ci%C3%AAncia%20de%20Dados%20para%20Neg%C3%B3cios-Fatec-Green?style=for-the-badge&labelColor=Black&color=Green" alt="Estudante de Ciência de Dados">
+<p align="center">
+👨🏻‍💻 Estudo para me tornar um Bom <i>Garoto de Programa</i>.
 </p>
-* 🙅🏻‍♂️ Meu nome é __*Pedro Henrique Santana da Silva*__.
-* 🔞 tenho __*23 anos*__.
-* 👨🏻‍🎓 Atualmente estou cursando __*Tecnólogo em Ciências de Dados para Negócios*__ na **Fatec - Sebrae**.
-* 👨🏻‍💻 Estudo para me tornar um __*Bom Garoto de Programa*__ xD.
 
-## To buscando um emprego, me chama 🧑🏻‍💻
+
+To buscando um emprego, me chama 🧑🏻‍💻
 * 📧 __*Email de contato:*__ pedrosilva.ph011@gmail.com
 
 ## Skills 🖥️⌨️🖱️
