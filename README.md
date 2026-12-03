@@ -8,7 +8,8 @@
   <img alt="Static Badge" src="https://img.shields.io/badge/2%C2%BA-Semestre-%2300A82D?style=for-the-badge">
 </p>
 <p align="center">
-👨🏻‍💻 Estudo para me tornar um Bom <i>Garoto de Programa</i>.
+  👨🏻‍💻 Estudo para me tornar um Bom <i>Garoto de Programa</i>.
+  <a href=https://www.linkedin.com/in/pedro-santana-7421a3214/><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 
